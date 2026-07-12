@@ -1,0 +1,22 @@
+ACME Corp Remote Work Policy (Excerpt)
+
+Section 1 — Eligibility
+All full-time employees who have completed 90 days of employment may request remote work up to three days per week. Managers approve schedules based on team coverage.
+
+Section 2 — Equipment
+The company provides a laptop, monitor, and headset. Employees must use company-managed devices for accessing internal systems. Personal devices are not permitted for VPN access.
+
+Section 3 — Security
+Multi-factor authentication (MFA) is mandatory for all cloud applications. Employees must enroll a hardware key or authenticator app within 14 days of hire. Passwords must be at least 14 characters.
+
+Section 4 — Data Handling
+Confidential customer data must not be stored on local drives. Use approved cloud storage only. Report lost or stolen devices within 24 hours to security@acme.com.
+
+Section 5 — Expenses
+Internet stipend of $50/month is available for fully remote employees. Submit receipts through the expense portal by the 25th of each month.
+
+Section 6 — Performance
+Remote employees are evaluated on outcomes, not hours online. Core collaboration hours are 10:00–15:00 in the employee's local timezone.
+
+Section 7 — Termination of Remote Privilege
+Repeated security violations or failure to meet availability requirements may result in revocation of remote work approval.

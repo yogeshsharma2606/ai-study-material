@@ -1,0 +1,7 @@
+ACME Employee Handbook — Benefits
+
+Health Insurance: Full-time employees are eligible on day 1.
+
+Parental Leave: 12 weeks paid leave for primary caregivers.
+
+MFA Requirement: All employees must enroll multi-factor authentication within 14 days of hire.
